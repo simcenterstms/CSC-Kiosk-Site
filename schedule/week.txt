@@ -1,16 +1,12 @@
-11/19/2026	ICM Final Prep OSCE	5:00 PM	Classroom 2
-11/19/2026	PCCM Fellows Code Blue Training	4:00 PM	Conference Room
-11/19/2026	Filming - Hospital	4:30 PM	Sim Lab 3
-11/20/2026	TIME Block 1 OSCE	4:00 PM	Classroom 1
-11/20/2026	PCCM Fellows Ultrasound Course	12:00 PM	Exam 13 & 17
-11/20/2026	High School Site Visit	1:45 PM	Classroom 2
-11/20/2026	PCCM Fellows Skills	4:30 PM	Procedural Skills
-11/23/2026	Emergency Medicine Clerkship Sim	10:30 AM	Sim Lab 1
-11/23/2026	Pediatric Clerkship Orientation Skills Session	12:00 PM	Procedural Skills
-11/23/2026	Anesthesia TEE/TTE Skills Session	3:00 PM	Procedural Skills
-11/24/2026	GI OSCE	12:45 PM	Classroom 1
-11/24/2026	Acute Care Clerkship OSCE 1b	3:45 PM	Classroom 1
-11/24/2026	Nurse Residency Hybrid Simulation	3:00 PM	Conference Room
-11/24/2026	Acute Care/Anesthesia Clerkship Skills	2:00 PM	Procedural Skills
-11/25/2026	Internal Medicine Resident Session	11:00 AM	Conference Room
-11/25/2026	Anesthesia TEE/TTE Skills Session	1:00 PM	Sim Lab 3
+11/30/2026	Emergency Medicine Clerkship Sim	10:30 AM	Sim Lab 1
+11/30/2026	Nursing Simulation	12:30 PM	Conference Room
+12/1/2026	SON Adult Health HNG 539 OSCE	11:30 AM	Classroom 1
+12/1/2026	OB/GYN Clerkship Skills Setup	5:00 PM	Exam 13 & 17
+12/2/2026	OB/GYN Clerkship Skills Session	11:00 AM	Exam 13 & 17
+12/2/2026	Neuro Clerkship OSCE 1a	11:45 AM	Classroom 1
+12/2/2026	Internal Medicine Resident Session	12:00 PM	Conference Room
+12/2/2026	Pediatric Clerkship Sim	4:00 PM	Sim Lab 1
+12/3/2026	SON Acute Care NP HNG 580 Sim Session	11:00 AM	Conference Room
+12/3/2026	ICM Cardiac & Thorax PE Exam OSCE	1:15 PM	Classroom 2
+12/3/2026	SON Acute Care NP HNG 580 Oral Exams	4:00 PM	Procedural Skills
+12/4/2026	SON HNG 515 Final Exam OSCE	5:00 PM	Classroom 1
