@@ -1,7 +1,6 @@
 11/30/2026	Emergency Medicine Clerkship Sim	10:30 AM	Sim Lab 1
 11/30/2026	Nursing Simulation	12:30 PM	Conference Room
 12/1/2026	SON Adult Health HNG 539 OSCE	11:30 AM	Classroom 1
-12/1/2026	OB/GYN Clerkship Skills Setup	5:00 PM	Exam 13 & 17
 12/2/2026	OB/GYN Clerkship Skills Session	11:00 AM	Exam 13 & 17
 12/2/2026	Neuro Clerkship OSCE 1a	11:45 AM	Classroom 1
 12/2/2026	Internal Medicine Resident Session	12:00 PM	Conference Room
