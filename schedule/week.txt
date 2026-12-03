@@ -7,5 +7,6 @@
 12/2/2026	Pediatric Clerkship Sim	4:00 PM	Sim Lab 2
 12/3/2026	SON Acute Care NP HNG 580 Sim Session	11:00 AM	Conference Room
 12/3/2026	ICM Cardiac & Thorax PE Exam OSCE	1:15 PM	Classroom 2
+12/3/2026	ICM Cardiac & Thorax MENTORS	1:15 PM	Classroom 1
 12/3/2026	SON Acute Care NP HNG 580 Oral Exams	4:00 PM	Procedural Skills
 12/4/2026	SON HNG 515 Final Exam OSCE	5:00 PM	Classroom 1
