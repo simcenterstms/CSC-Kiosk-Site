@@ -1,7 +1,6 @@
 12/14/2026	CPX Exam	5:00 PM	Classroom 2
 12/14/2026	Emergency Medicine Clerkship Sim	10:30 AM	Sim Lab 1
 12/14/2026	Emergency Medicine Sub-I Skills Session	10:00 AM	Procedural Skills
-12/15/2026	OB/GYN Dept In-Situ Sim	10:00 AM	Offsite 1
 12/15/2026	CPX Exam	5:00 PM	Classroom 2
 12/15/2026	Pediatric Emergency Medicine POCUS Training	12:00 PM	Procedural Skills
 12/15/2026	Medicine Clerkship Sim Session 1	3:00 PM	Sim Lab 3
@@ -10,16 +9,12 @@
 12/16/2026	Neuro Clerkship LP Skills	9:00 AM	Procedural Skills
 12/16/2026	Dental Anesthesia Resident Session	12:00 PM	Classroom 3
 12/16/2026	Pediatric Clerkship OSCE 2	12:30 PM	Classroom 2
-12/16/2026	Pediatric Emergency Medicine Fellow In-Situ Sim	10:00 AM	Sim Lab 3
 12/16/2026	Neuro Clerkship OSCE 1b	11:45 AM	Classroom 1
 12/16/2026	Internal Medicine Resident Session	12:00 PM	Conference Room
 12/16/2026	Pediatric Emergency Medicine Fellow Skills Session	11:00 AM	Sim Lab 3
-12/16/2026	ICM Final Exam OSCE	3:30 PM	Classroom 2
-12/16/2026	NICU Fellows Sim	3:00 PM	Classroom 3
 12/16/2026	Anesthesia Airway Workshop	4:00 PM	Conference Room
 12/16/2026	Ultrasound Guided IV Insertion Skills	4:00 PM	Exam 13 & 17
 12/17/2026	ICM Final Exam OSCE	5:00 PM	Classroom 2
-12/17/2026	Emergency Medicine Resident Skills Session	1:00 PM	Procedural Skills
 12/17/2026	Emergency Medicine Resident Session	1:00 PM	Conference Room
 12/17/2026	SOM Ultrasound Academy	6:00 PM	Classroom 1
 12/18/2026	ICM Final Exam OSCE	5:00 PM	Classroom 1
