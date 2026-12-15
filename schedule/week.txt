@@ -7,7 +7,6 @@
 12/15/2026	Medicine Clerkship Ultrasound Session 2	3:00 PM	Procedural Skills
 12/15/2026	Pediatric Clerkship Sim	4:00 PM	Sim Lab 2
 12/16/2026	Neuro Clerkship LP Skills	9:00 AM	Procedural Skills
-12/16/2026	Dental Anesthesia Resident Session	12:00 PM	Classroom 3
 12/16/2026	Pediatric Clerkship OSCE 2	12:30 PM	Classroom 2
 12/16/2026	Neuro Clerkship OSCE 1b	11:45 AM	Classroom 1
 12/16/2026	Internal Medicine Resident Session	12:00 PM	Conference Room
