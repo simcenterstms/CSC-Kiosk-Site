@@ -18,3 +18,8 @@
 12/17/2026	SOM Ultrasound Academy	6:00 PM	Conference Room
 12/18/2026	ICM Final Exam OSCE	5:00 PM	Classroom 1
 12/18/2026	OB/GYN Faculty Sim	11:00 AM	Sim Lab 1
+12/21/2026	Emergency Medicine Clerkship Sim	10:30 AM	Sim Lab 1
+12/21/2026	Psych Clerkship OSCE 2	3:30 PM	Classroom 1
+12/22/2026	Acute Care/Anesthesia Clerkship Skills	2:00 PM	Procedural Skills
+12/23/2026	Dental Anesthesia Resident Session	12:00 PM	Classroom 3
+12/23/2026	Internal Medicine Resident Session	12:00 PM	Conference Room
